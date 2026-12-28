@@ -298,6 +298,32 @@
             .hero h1 { font-size: 2.5rem; }
             .project-info { padding: 25px; }
         }
+
+        /* --- TRAILER DE PRESENTACIÓN DEVOURING PRODUCTIONS --- */
+        .portfolio-trailer {
+            width: min(1200px, 90%);
+            margin: 55px auto 75px;
+            overflow: hidden;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.10);
+            background: #000;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+        }
+        .portfolio-trailer iframe {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            border: 0;
+        }
+        @media (max-width: 600px) {
+            .portfolio-trailer {
+                width: 94%;
+                margin: 35px auto 55px;
+                border-radius: 10px;
+            }
+        }
+
     </style>
 </head>
 
@@ -332,6 +358,18 @@
             <span class="tech-pill">Godot 4</span>
         </div>
     </header>
+
+
+    <!-- TRAILER DE PRESENTACIÓN: aparece antes de Proyectos Destacados -->
+    <section class="portfolio-trailer" aria-label="Trailer de presentación de Devouring Productions">
+        <iframe
+            src="trailer-devouring.html"
+            title="Trailer de presentación de Devouring Productions"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            loading="eager">
+        </iframe>
+    </section>
 
     <h2 class="section-title" id="proyectos">Proyectos Destacados</h2>
 
@@ -559,7 +597,6 @@
     </script>
 </body>
 </html>
-
 
 
 
